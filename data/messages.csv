@@ -1,0 +1,42 @@
+message,label
+"Congratulations! You won a lottery prize of $50000. Click here to claim now.",scam
+"Your bank account will be suspended today. Verify your details immediately.",scam
+"URGENT: Your account has been selected for a cash reward. Send your OTP to receive it.",scam
+"You have won a free iPhone. Pay the delivery fee using this link.",scam
+"Your package is waiting. Pay ₹25 to avoid cancellation: http://example.com",scam
+"Congratulations! You have been selected for a work from home job. Pay ₹2000 registration fee.",scam
+"Your UPI account will be blocked unless you complete verification immediately.",scam
+"Claim your exclusive government benefit by entering your Aadhaar and bank details.",scam
+"Your credit card has been temporarily blocked. Click the link to reactivate it.",scam
+"Final warning! Your electricity connection will be disconnected today. Pay immediately.",scam
+"You received a cashback reward. Share your OTP to transfer the money.",scam
+"Your account won a special bonus. Send your PIN to confirm the transaction.",scam
+"Limited time offer! Invest ₹5000 today and receive guaranteed returns of ₹50000.",scam
+"Your email storage is full. Login through this link to prevent account deletion.",scam
+"Congratulations, you have been chosen for a scholarship. Pay the processing fee to continue.",scam
+"Security alert! Confirm your password and OTP immediately to prevent account closure.",scam
+"Earn ₹10000 per day from home. Pay a small joining fee to start today.",scam
+"Your tax refund is ready. Submit your bank details using the attached link.",scam
+"Your SIM card will be deactivated within 24 hours. Verify your identity now.",scam
+"You have won a shopping voucher. Click the link and enter your card details to claim.",scam
+"Your order has been shipped and is expected to arrive tomorrow.",genuine
+"Your appointment with Dr. Rao is scheduled for tomorrow at 10 AM.",genuine
+"Please find attached the meeting agenda for tomorrow's discussion.",genuine
+"Your electricity bill of ₹850 is due on September 5.",genuine
+"Your monthly bank statement is now available in your account.",genuine
+"Your package has been delivered successfully.",genuine
+"The college has scheduled the project review for Monday at 11 AM.",genuine
+"Your interview is scheduled for September 3 at 2 PM.",genuine
+"Your flight booking has been confirmed for September 10.",genuine
+"Your food delivery will arrive in approximately 20 minutes.",genuine
+"Your payment of ₹750 was successfully completed.",genuine
+"Your library book is due for return next Friday.",genuine
+"Your internship certificate is available for download from the student portal.",genuine
+"The team meeting has been moved to 3 PM tomorrow.",genuine
+"Your train ticket booking has been confirmed.",genuine
+"Your monthly subscription will renew on September 12.",genuine
+"Your examination timetable has been published on the college website.",genuine
+"Your order has been cancelled as requested.",genuine
+"Your salary has been credited to your registered bank account.",genuine
+"Your doctor has confirmed your appointment for Monday morning.",genuine
+"Please submit the assignment before the deadline mentioned by your instructor.",genuine

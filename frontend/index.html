@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ScamShield AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+
+            <div class="logo">
+                🛡️
+            </div>
+
+            <div>
+                <h1>ScamShield AI</h1>
+
+                <p>
+                    AI-Powered Scam Message Detection
+                </p>
+            </div>
+
+        </header>
+
+
+        <!-- Main Card -->
+        <main>
+
+            <h2>Check a Message</h2>
+
+            <p class="description">
+                Paste an SMS, email, or message below to analyze
+                whether it may be a scam.
+            </p>
+
+
+            <!-- Message Input -->
+
+            <textarea id="messageInput" placeholder="Paste your suspicious message here..."></textarea>
+
+
+            <!-- Analyze Button -->
+
+            <button id="analyzeButton" onclick="analyzeMessage()">
+                Analyze Message
+            </button>
+
+
+            <!-- Loading -->
+
+            <div id="loading" class="hidden">
+                Analyzing message...
+            </div>
+
+
+            <!-- Result -->
+
+            <div id="result" class="result hidden">
+
+                <div class="result-header">
+
+                    <h2 id="prediction">
+                        SCAM
+                    </h2>
+
+                    <div id="riskScore" class="risk-score">
+                        0%
+                    </div>
+
+                </div>
+
+
+                <div class="result-details">
+
+                    <div class="detail">
+
+                        <span class="label">
+                            Category
+                        </span>
+
+                        <span id="category" class="value">
+                            -
+                        </span>
+
+                    </div>
+
+
+                    <div class="detail">
+
+                        <span class="label">
+                            Confidence
+                        </span>
+
+                        <span id="confidence" class="value">
+                            -
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Indicators -->
+
+                <div class="indicators">
+
+                    <h3>
+                        Suspicious Indicators
+                    </h3>
+
+                    <ul id="indicatorList"></ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- Error -->
+
+            <div id="error" class="error hidden"></div>
+
+        </main>
+
+
+        <!-- Footer -->
+
+        <footer>
+
+            <p>
+                ScamShield AI • Machine Learning Project
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
